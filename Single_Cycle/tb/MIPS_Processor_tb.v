@@ -11,7 +11,7 @@ end
 
 initial begin
     //MEM File for instructions:
-    $readmemh("C:/Users/LENOVO/Documents/MIPS_Verilog/Single_Cycle/Test1.mem", DUT_MIPS.instruction_mem.mem);
+    $readmemh("Single_Cycle/tb/Test1.mem", DUT_MIPS.instruction_mem.mem);
     // reset all at beginning for initialization
     reset_n = 0;
     @(negedge clk);
