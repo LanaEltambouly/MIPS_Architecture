@@ -1,6 +1,6 @@
 # MIPS
 
-> **Note:** This repository is a work in progress and will be continued later on.
+![Status](https://img.shields.io/badge/status-work%20in%20progress-yellow)
 
 ## Single-Cycle MIPS
 
